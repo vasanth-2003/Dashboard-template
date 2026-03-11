@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* @config {
+  darkMode: 'class'
+} */
+
+
+
+@layer components{
+  .inputField{
+   @apply w-full rounded-lg border border-[#cbd5e1] bg-white dark:bg-gray-800 dark:border-gray-600 px-4 py-3 text-[15px] text-[#475569] dark:text-gray-200 placeholder-[#94a3b8] dark:placeholder-gray-500 
+   outline-none transition-all focus:border-[#4d64ff] dark:focus:border-blue-500 
+   focus:ring-1 focus:ring-[#4d64ff] dark:focus:ring-blue-500
+  }
+  .btn-style{
+    @apply w-full rounded-lg bg-[#4d64ff] py-3.5 text-base font-medium text-white transition-colors hover:bg-[#3b52e0] focus:outline-none focus:ring-2 focus:ring-[#b8c6ff] dark:focus:ring-blue-500
+  }
+  .card{
+    @apply  w-full  rounded-[14px] border-2 border-gray-100 bg-white dark:bg-gray-800 dark:border-gray-700 p-6 shadow-md
+  }
+}
+input::-ms-reveal { display: none; }
+
+*{
+  font-family:"Rubik"
+}
+
