@@ -31,7 +31,7 @@ const Login = () => {
         <h1 className="text-end cursor-pointer flex justify-end my-4 items-center text-gray-600 dark:text-gray-400">Drag me to Dashboard <span><ChevronRight/></span></h1>
         </Link>
         
-        <div className="max-w-md w-full mx-auto">
+        <div className="max-w-md w-full mx-auto test">
           <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">Sign In!</h1>
           <p className="text-sm sm:text-base mb-6 text-gray-600 dark:text-gray-400">
             Enter your email and password to sign in!
